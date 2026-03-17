@@ -7,11 +7,47 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace Exam_HoTen
+namespace Exam01_DinhQuocKhanh
 {
 
 
     public partial class QTTour
     {
+
+        /// <summary>
+        /// txtTenTour control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.TextBox txtTenTour;
+
+        /// <summary>
+        /// btnTraCuu control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Button btnTraCuu;
+
+        /// <summary>
+        /// hlThem control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.HyperLink hlThem;
+
+        /// <summary>
+        /// gvTour control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.GridView gvTour;
     }
 }

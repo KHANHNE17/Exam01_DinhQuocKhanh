@@ -5,7 +5,7 @@ using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
 
-namespace Exam_HoTen
+namespace Exam01_DinhQuocKhanh
 {
     public partial class XemTour : System.Web.UI.Page
     {

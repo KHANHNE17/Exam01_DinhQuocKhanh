@@ -1,1 +1,1 @@
-﻿<%@ Application Codebehind="Global.asax.cs" Inherits="WebDuLich.Global" Language="C#" %>
+﻿<%@ Application Codebehind="Global.asax.cs" Inherits="Exam01_DinhQuocKhanh.Global" Language="C#" %>
